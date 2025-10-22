@@ -1,0 +1,8 @@
+# ACT1_HTTP_Server: Simple PHP Socket HTTP Server
+
+This project implements a basic HTTP server using PHP's socket functions, capable of
+serving **200 (Success)** and **404 (Not Found)** responses.
+
+## Group Partners:
+- **Lead Developer:** [Yvette Gwen E. Aguanta]
+- **Collaborator:** [Kriz Ann Althea J. Alia]
